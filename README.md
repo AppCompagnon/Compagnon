@@ -5,6 +5,8 @@ Ton allié scolaire open-source pour t'aider tout le temps !
 
 > Une appli open-source, c'est une application que tu peux faire confiance car son code ou/et ses fichiers sont entièrement publics.
 
+> Contactez-nous via l'e-mail suivant : hello@compagnon.natolix.me ou contact@natolix.me
+
   <div class="badges">
         <img alt="Téléchargements" src="https://img.shields.io/github/downloads/AppCompagnon/Compagnon/total">
         <img alt="Contributeurs" src="https://img.shields.io/github/contributors/AppCompagnon/Compagnon?color=blue">
